@@ -1,3 +1,5 @@
+//ATIVIDADE - JOGO DE ADIVINHAÇÃO UTILIZANDO Math.floor e Math.random
+//HENRY PORTES
 
 const readline = require("readline");
 
