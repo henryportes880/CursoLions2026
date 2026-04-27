@@ -1,0 +1,45 @@
+// [CRONOGRAMA DE ENTREGA]:
+// QUINTA-FEIRA: Gerar repositório local e commitar tudo (Backup de segurança).
+// SEGUNDA-FEIRA: Subir (push) para o GitHub (Entrega final).
+
+============================================================
+🚀 COMANDOS NODE.JS & TERMINAL (ESSENCIAIS)
+============================================================
+> node arquivo.js     - Executa seu código.
+> npm init -y         - Cria o package.json (inicia projeto Node).
+> CTRL + C            - Para um código travado (útil em loops infinitos).
+> cls                 - Limpa a tela do terminal (Windows).
+> clear               - Limpa a tela do terminal (Mac/Linux/GitBash).
+> TAB                 - Auto-completa nomes de arquivos (evita erro de digitação).
+> Seta para Cima      - Volta para o último comando que você usou.
+
+============================================================
+📂 NAVEGAÇÃO E ARQUIVOS
+============================================================
+> ls                  - Lista todos os arquivos da pasta atual.
+> cd nome_da_pasta    - Entra em uma pasta específica.
+> cd ..               - Volta para a pasta anterior (pai).
+> mkdir nome          - Cria uma pasta nova.
+> rm nome_arquivo     - Apaga um arquivo (CUIDADO!).
+
+============================================================
+🐙 GIT - PASSO A PASSO (QUINTA-FEIRA - LOCAL)
+============================================================
+1. git init                   - Inicia o rastreio do Git na pasta.
+2. git add .                  - Prepara todos os arquivos para serem salvos.
+3. git commit -m "Meus Exs"   - Salva a versão atual no seu computador.
+4. git status                 - Mostra se há algo que você esqueceu de salvar.
+
+============================================================
+🐙 GIT - PASSO A PASSO (SEGUNDA-FEIRA - NUVEM)
+============================================================
+5. git branch -M main         - Garante que você está na branch principal.
+6. git remote add origin URL  - Conecta a pasta ao seu link do GitHub.
+7. git push -u origin main    - Envia tudo para o site do GitHub.
+
+============================================================
+⚠️ CASO ALGO DÊ ERRADO
+============================================================
+> git remote -v               - Verifica qual link do GitHub está conectado.
+> git remote remove origin    - Remove o link atual (caso tenha colado o errado).
+> git log --oneline           - Vê seus commits de forma resumida.
